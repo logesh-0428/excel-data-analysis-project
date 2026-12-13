@@ -16,4 +16,4 @@
 - PQ.xlsx - Main Project File
 
 ## Author
-S.Mohan - Aspiring Data Analyst
+N.LOGESH - Aspiring Data Analyst
